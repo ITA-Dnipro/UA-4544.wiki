@@ -1,4 +1,4 @@
-# User Registration (Unified Endpoint)
+# `POST` `/api/auth/register/`
 
 This endpoint handles registration for both **Startups** and **Investors**. The system dynamically creates the appropriate profile based on the `role` field and initiates the email verification process.
 
@@ -60,7 +60,7 @@ The following fields are mapped from the request to the respective profile model
 }
 ```
 
-## Responses
+## Responses 
 #### 201 Created
 Returned on successful registration OR if the email already exists (Security Policy)
 ```json
@@ -69,6 +69,7 @@ Returned on successful registration OR if the email already exists (Security Pol
   "detail": "Verification email sent. Please check your inbox."
 }
 ```
+### Error Responses
 #### 400 Bad Request
 Returned if validation fails (e.g., weak password or malformed email).
 ```json
