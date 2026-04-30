@@ -38,7 +38,7 @@ The following fields are mapped from the request to the respective profile model
 ## Example Request
 `POST` `/api/auth/register/`
 
-**Body (Startup):**
+#### Body (Startup):
 ```json
 {
   "email": "founder@startup.io",
@@ -49,7 +49,7 @@ The following fields are mapped from the request to the respective profile model
   "website": "https://techflow.io"
 }
 ```
-**Body (Investor):**
+#### Body (Investor):
 ```json
 {
   "email": "investor@example.com",
