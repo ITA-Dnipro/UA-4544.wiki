@@ -74,7 +74,6 @@ Returned on successful registration OR if the email already exists (Security Pol
 Returned if validation fails (e.g., weak password or malformed email).
 ```json
 {
-  "error": "validation_error",
   "details": {
     "password": [
       "Ensure this field has at least 8 characters."
