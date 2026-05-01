@@ -19,6 +19,10 @@ On success, it returns:
 
 ## Request
 
+**URL:** `/api/auth/login/`  
+**Method:** `POST`  
+**Access:** Public  
+
 ### Request body
 
 ```json
