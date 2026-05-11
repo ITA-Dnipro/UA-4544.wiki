@@ -1,5 +1,5 @@
 # `GET /api/profiles/{id}/`
-# `PUT/PATCH ## /api/profiles/{id}/`
+# `PUT/PATCH /api/profiles/{id}/`
 
 The Unified Profile API provides a single, "smart" endpoint for managing both Startup and Investor profiles.
 | Method | Endpoint | Access | Description |
