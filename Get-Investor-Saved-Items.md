@@ -70,7 +70,6 @@ The response is a paginated list of saved item cards:
 
 - 200 OK — success, returns the list
 - 403 Forbidden — only accessible to the owner or superuser
-- 401 Unauthorized — unauthenticated request
 
 ---
 
