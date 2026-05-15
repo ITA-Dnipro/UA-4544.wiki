@@ -89,16 +89,6 @@ GET /api/users/42/saved/?page=2&page_size=5
 
 ## Notes
 - For unavailable projects (e.g., private/unlisted), only minimal info and the reason for unavailability are returned.
-
-## Overview
-
-These endpoints allow investors to add and remove items from their personal saved list.
-
-Supported item types:
-- `startup` — maps to `StartupProfile`
-- `company` — also maps to `StartupProfile`
-- `project` — maps to `Project`
-
 ---
 # `POST` `/api/users/{user_id}/saved/` 
 ## POST — Save an item
