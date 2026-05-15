@@ -89,8 +89,6 @@ GET /api/users/42/saved/?page=2&page_size=5
 
 ## Notes
 - For unavailable projects (e.g., private/unlisted), only minimal info and the reason for unavailability are returned.
-# `POST` `/api/users/{user_id}/saved/` 
-# `DELETE` `/api/users/{user_id}/saved/{saved_id}/`
 
 ## Overview
 
@@ -102,7 +100,7 @@ Supported item types:
 - `project` — maps to `Project`
 
 ---
-
+# `POST` `/api/users/{user_id}/saved/` 
 ## POST — Save an item
 
 **URL:** `/api/users/{user_id}/saved/`  
@@ -164,6 +162,7 @@ Returns the same `saved_id` and `saved_at` as when the item was first saved. Dup
 
 ---
 
+# `DELETE` `/api/users/{user_id}/saved/{saved_id}/`
 ## DELETE — Remove a saved item
 
 **URL:** `/api/users/{user_id}/saved/{saved_id}/`  
